@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+keys/
+data/
+
+# ANS certificate keys (from ans-cli generate-csr). Never commit these.
+certs/
